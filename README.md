@@ -1,16 +1,39 @@
-## Hi there 👋
+# 你好，我是 DGKL 👋
 
-<!--
-**DGKL05/DGKL05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 计算机科学与技术专业本科生
+💻 Java 后端开发学习者 | Spring Boot | Spring Cloud
+🤖 AI Agent 项目实践者 | 后端工程化方向
+🏆 算法竞赛爱好者
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 关于我
+
+你好，我是 DGKL，一名计算机科学与技术专业本科生，目前主要的技术栈是 **Java 后端开发、Spring Boot、Spring Cloud、微服务架构、AI Agent 工程化开发**。
+
+大学期间，我积极参加算法竞赛，具备较好的数据结构与算法基础。虽然我曾参加过三次 ICPC 区域赛但暂未获奖，但这段经历让我在算法思维、团队协作、问题拆解、调试能力以及高压环境下的编码能力方面得到了很大提升。
+
+
+---
+
+## 🏆 获奖经历
+
+### 算法与程序设计竞赛
+
+
+| 时间    | 比赛名称                     | 获奖情况                  |
+| ------- | ---------------------------- | ------------------------- |
+| 2025-03 | 团体程序设计天梯赛普及赛国赛 | 一等奖                    |
+| 2025-04 | 团体程序设计天梯赛国赛       | 三等奖                    |
+| 2025-04 | 蓝桥杯省赛                   | 二等奖                    |
+| 2025-06 | 广东省大学生程序设计竞赛     | 铜奖                    |
+| 2025-07 | 睿抗编程赛道省赛             | 二等奖                    |
+| 2025-09 | CSP 认证                     | 220 分，全国排名前 14.72% |
+| 2026    | 牛客寒假算法训练营           | 二等奖，全国排名前 1500+  |
+
+### ICPC 参赛经历
+
+- 曾三次参加 ICPC 区域赛
+- 在训练和比赛过程中积累了算法设计、团队协作、代码调试和临场解题经验
+- 虽然暂未在 ICPC 区域赛中获奖，但这段经历让我更加重视基础能力和持续学习
+
